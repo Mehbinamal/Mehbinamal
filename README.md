@@ -10,7 +10,7 @@ I'm Amal Mehabin P, an Integrated MSc Computer Science (AI and Data Science) stu
 
 A community confession wall with moderation, rate limiting and Instagram sharing. [Live site](https://hey-delulu.vercel.app/)
 
-<a href="https://myattendancepal.tech"><img src="assets/attendance.svg" width="100%" alt="My Attendance Pal: plan and track your attendance"></a>
+<a href="https://my-attendance-pal.vercel.app/"><img src="assets/attendance.svg" width="100%" alt="My Attendance Pal: plan and track your attendance"></a>
 
 A student tool for planning and tracking attendance. [Live site](https://myattendancepal.tech)
 
